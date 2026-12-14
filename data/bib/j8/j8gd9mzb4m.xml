@@ -42,6 +42,12 @@
     <marc:datafield tag="035" ind1=" " ind2=" ">
       <marc:subfield code="a">vtls000685106</marc:subfield>
     </marc:datafield>
+    <marc:datafield tag="035" ind1=" " ind2=" ">
+      <marc:subfield code="a">vtls000733015</marc:subfield>
+    </marc:datafield>
+    <marc:datafield tag="035" ind1=" " ind2=" ">
+      <marc:subfield code="a">(UNK)vtls000685106</marc:subfield>
+    </marc:datafield>
     <marc:datafield tag="245" ind1="0" ind2="0">
       <marc:subfield code="a">Mutiara di bawah bayu - 2012</marc:subfield>
     </marc:datafield>
